@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>to do list Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-left">
+      <h2>to do list</h2>
+      <div class="tabs">
+        <span class="tab active">Board</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <button class="logout-btn">Logout</button>
+    </div>
+  </header>
+
+  <div class="board">
+    <div class="column" data-status="New">
+      <div class="column-header">
+        <span class="column-title">New</span>
+        <span class="column-count">0</span>
+      </div>
+      <div class="column-body" id="new">
+        <button class="new-item-btn">+ New item</button>
+      </div>
+    </div>
+    <div class="column" data-status="Active">
+      <div class="column-header">
+        <span class="column-title">Active</span>
+        <span class="column-count">0</span>
+      </div>
+      <div class="column-body" id="active"></div>
+    </div>
+    <div class="column" data-status="Closed">
+      <div class="column-header">
+        <span class="column-title">Closed</span>
+        <span class="column-count">0</span>
+      </div>
+      <div class="column-body" id="closed"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
