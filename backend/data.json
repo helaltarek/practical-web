@@ -1,0 +1,72 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "يي"
+    },
+    {
+      "id": 2,
+      "username": "شسي"
+    },
+    {
+      "id": 3,
+      "username": "helal"
+    },
+    {
+      "id": 4,
+      "username": "hekak"
+    },
+    {
+      "id": 5,
+      "username": "hella"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "userId": 1,
+      "text": "شسي"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "text": "يسي"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "text": "شسيشسي",
+      "status": "Active"
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "text": "شسيشس",
+      "status": "Active"
+    },
+    {
+      "id": 5,
+      "userId": 3,
+      "text": "test",
+      "status": "Active"
+    },
+    {
+      "id": 6,
+      "userId": 4,
+      "text": "asdasd",
+      "status": "New"
+    },
+    {
+      "id": 7,
+      "userId": 3,
+      "text": "test1",
+      "status": "Closed"
+    },
+    {
+      "id": 8,
+      "userId": 3,
+      "text": "ttt",
+      "status": "New"
+    }
+  ]
+}
